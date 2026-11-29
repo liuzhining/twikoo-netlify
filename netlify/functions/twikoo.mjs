@@ -9,6 +9,7 @@ const { default: handleTwikoo } = await import('twikoo-netlify');
 
 const allowedOrigins = new Set([
   'https://liuzhining.com',
+  'https://www.liuzhining.com',
   'http://localhost:4000',
   'http://127.0.0.1:4000',
 ]);
@@ -34,3 +35,4 @@ export default async function handleRequest(request, context) {
     headers,
   });
 }
+
